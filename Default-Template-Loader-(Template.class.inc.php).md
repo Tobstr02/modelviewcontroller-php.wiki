@@ -20,7 +20,7 @@ If the key is not found, nothing will be replaced.
 If there are several keys with the same name in the template, they will all be replaced with the variable `$a_value`.
 
 ### getHtml()
-The function getHtml() is used to get the template as a finished string.
+The function `getHtml()` is used to get the template as a finished string.
 
 All not replace placeholders are removed so that no sensitive data gets to the public world. :O
 
